@@ -5,9 +5,7 @@ uint16 current_hp                       # 机器人当前血量
 uint16 maximum_hp                       # 机器人血量上限
 uint16 shooter_barrel_cooling_value     # 机器人枪口热量每秒冷却值
 uint16 shooter_barrel_heat_limit        # 机器人枪口热量上限
-
-# 实时底盘缓冲能量和射击热量数 (裁判系统串口协议 V1.7.0 0x0202)
-uint16 shooter_17mm_1_barrel_heat       # 第 1 个 17mm 发射机构的枪口热量
+uint16 chassis_power_limit              # 机器人底盘功率上限
 
 # 本机机器人位置数据 (裁判系统串口协议 V1.7.0 0x0203)
 geometry_msgs/Pose robot_pos              # 本机器人姿态
@@ -27,6 +25,8 @@ uint8 hp_deduction_reason               # 血量变化类型
 
 # 允许发弹量 (裁判系统串口协议 V1.7.0 0x0208)
 uint16 projectile_allowance_17mm        # 17mm 弹丸剩余发射次数
+uint16 projectile_allowance_42mm        # 42mm 弹丸剩余发射次数
 uint16 remaining_gold_coin              # 剩余金币数量
+uint16 projectile_allowance_fortress    # 堡垒增益点提供的储备 17mm 弹丸
 
 bool is_hp_deduced                      # 血量是否下降（上位机二次处理）
